@@ -1,10 +1,12 @@
 import ListGroup from "./components/ListGroup";
 
-
-function App(){
-  return <div><ListGroup></ListGroup></div>
-};
-
-
+let items = ["Quito", "Guayaquil", "Samborondon", "Machala", "Cuenca"];
+function App() {
+    return (
+        <div>
+            <ListGroup items={items} heading="Cities"></ListGroup>
+        </div>
+    );
+}
 
 export default App;
